@@ -1,0 +1,31 @@
+{
+ "name": "Financial Department - Christ Gospel Church",
+ "short_name": "Financial Dept",
+ "description": "Financial Department, Christ Gospel Church, Spirit of Grace Center, Bernard Farm, Paynesville City, Monrovia, Liberia",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#FBF6EA",
+ "theme_color": "#241349",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
